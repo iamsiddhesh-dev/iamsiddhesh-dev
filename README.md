@@ -1,4 +1,4 @@
-<a href="https://siddhesh26.is-a.dev"><img src="https://raw.githubusercontent.com/iamsiddhesh-dev/iamsiddhesh-dev/main/assets/winter.svg" width="100%" alt="SIDDHESHK in icy letters over a snowy village"></a>
+<a href="https://siddhesh26.is-a.dev"><img src="https://raw.githubusercontent.com/iamsiddhesh-dev/iamsiddhesh-dev/main/assets/siddhesh-ice.svg" width="100%" alt="SIDDHESH in icy letters over a snowy village"></a>
 
 <p align="center"><strong><a href="https://siddhesh26.is-a.dev">Portfolio</a> &nbsp;·&nbsp; <a href="https://x.com/__iamsiddhesh__">X</a></strong></p>
 
