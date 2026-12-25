@@ -25,4 +25,4 @@
   </tr>
 </table>
 
-<p align="center"><img src="https://raw.githubusercontent.com/iamsiddhesh-dev/iamsiddhesh-dev/main/assets/ice-tools.webp" width="358" alt="Python, TypeScript, Next.js, React, FastAPI, PostgreSQL, Supabase, Cloudflare, Docker"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/iamsiddhesh-dev/iamsiddhesh-dev/main/assets/ice-stack.webp" width="358" alt="Python, TypeScript, Go, Rust, Next.js, React, Docker, Langfuse, Sentry"></p>
